@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Wolf Auto Attack V2",
+    "description": "Tamed wolves auto attack nearby hostile mobs and return to owner",
+    "uuid": "63d13910-17ed-4200-b6a0-d4536a8c34b4",
+    "version": [2, 0, 0],
+    "min_engine_version": [1, 21, 100]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "96552c64-66fa-4bc5-9637-6c909ce8675d",
+      "version": [2, 0, 0]
+    }
+  ]
+}
